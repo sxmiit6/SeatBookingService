@@ -70,7 +70,7 @@ Part of the SmartBus microservices architecture (routed via Spring Cloud API Gat
 - [x] Initialize repository & service documentation
 - [x] Setup Spring Boot project (`Web`, `JPA`, `MySQL`, `Redis`, `Validation`)
 - [x] Configure `application.yml` with environment variable fallbacks
-- [ ] Create JPA entities (`Booking`, `BookingPassenger`) & repositories
+- [x] Create JPA entities (`Booking`, `BookingPassenger`) & repositories
 - [ ] Implement Redis `SeatLockService` (`lock`, `release`, `getLockedSeats`)
 - [ ] Implement `BookingService` (idempotency + lock revalidation + cancel)
 - [ ] Build REST controllers & global exception handler (`409 Conflict`, etc.)
