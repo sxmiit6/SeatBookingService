@@ -1,5 +1,6 @@
 package com.smartbus.booking.controller;
 
+import lombok.RequiredArgsConstructor;
 import org.springframework.data.redis.connection.RedisConnection;
 import org.springframework.data.redis.core.StringRedisTemplate;
 import org.springframework.http.ResponseEntity;
@@ -16,15 +17,11 @@ import java.util.Map;
  */
 @RestController
 @RequestMapping("/api/health")
+@RequiredArgsConstructor
 public class HealthController {
 
     private final JdbcTemplate jdbcTemplate;
     private final StringRedisTemplate redisTemplate;
-
-    public HealthController(JdbcTemplate jdbcTemplate, StringRedisTemplate redisTemplate) {
-        this.jdbcTemplate = jdbcTemplate;
-        this.redisTemplate = redisTemplate;
-    }
 
     @GetMapping
     public ResponseEntity<Map<String, Object>> checkHealth() {
