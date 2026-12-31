@@ -72,6 +72,6 @@ Part of the SmartBus microservices architecture (routed via Spring Cloud API Gat
 - [x] Configure `application.yml` with environment variable fallbacks
 - [x] Create JPA entities (`Booking`, `BookingPassenger`) & repositories
 - [x] Implement Redis `SeatLockService` (`lock`, `release`, `getLockedSeats`)
-- [ ] Implement `BookingService` (idempotency + lock revalidation + cancel)
+- [x] Implement `BookingService` (idempotency + lock revalidation + cancel)
 - [ ] Build REST controllers & global exception handler (`409 Conflict`, etc.)
 - [ ] Add `Dockerfile` for final multi-service deployment
